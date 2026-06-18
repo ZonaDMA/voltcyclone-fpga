@@ -1,0 +1,6 @@
+board:
+  name: pcileech_35t325_x1
+  fpga: xc7a35t
+  package: fgg484
+  speed: -1
+  lanes: 1

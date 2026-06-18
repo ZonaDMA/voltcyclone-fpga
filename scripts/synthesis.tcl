@@ -1,0 +1,1 @@
+# Vivado synthesis script

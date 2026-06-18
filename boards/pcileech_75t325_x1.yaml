@@ -1,0 +1,6 @@
+board:
+  name: pcileech_75t325_x1
+  fpga: xc7a75t
+  package: fgg484
+  speed: -1
+  lanes: 1
