@@ -1,0 +1,6 @@
+board:
+  name: PCIeSquirrel
+  fpga: xc7a35t
+  package: fgg484
+  speed: -1
+  lanes: 1
